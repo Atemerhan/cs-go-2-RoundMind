@@ -1,5 +1,9 @@
 # RoundMind
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](./LICENSE)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933.svg)](https://nodejs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg)](https://www.typescriptlang.org/)
+
 RoundMind 是 CS2 Premier / Competitive 爆破模式的冻结时间经济教练。Möbi 用己方现金、已有装备和已结束的回合给出满购、强起、白给或存枪建议，并说明理由。对手经济以区间估算显示。
 
 RoundMind is a freeze-time economy coach for CS2 Premier and Competitive defusal matches. Möbi uses your side's cash, equipment, and completed rounds to suggest a full buy, force buy, eco, or save, with a short explanation. Opponent economy is shown as an estimated range.
@@ -90,6 +94,10 @@ npm run review -w @roundmind/post-match -- ./match.json
 
 ### GitHub Pages
 
-Pages 只发布手动计算器的静态构建，本机 GSI 用本地网页体验。现有工作流已成功构建并上传产物，部署阶段返回 404。启用前先确认私有仓库支持 Pages，再在 [Settings → Pages](https://github.com/Atemerhan/cs-go-2-RoundMind/settings/pages) 将 Source 设为 **GitHub Actions**。配置后可重新运行 [Pages 工作流](https://github.com/Atemerhan/cs-go-2-RoundMind/actions/workflows/pages.yml)。
+Pages 只发布手动计算器的静态构建，本机 GSI 用本地网页体验。在 [Settings → Pages](https://github.com/Atemerhan/cs-go-2-RoundMind/settings/pages) 将 Source 设为 **GitHub Actions** 后，即可运行 [Pages 工作流](https://github.com/Atemerhan/cs-go-2-RoundMind/actions/workflows/pages.yml) 部署在线计算器。
 
-Pages serves the static manual calculator. Use the local web app for GSI. The existing workflow built and uploaded the artifact, then received a 404 from the deployment endpoint. Confirm Pages is available for this private repository and set **GitHub Actions** as the source before rerunning the workflow. See [GitHub's Pages setup guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+Pages serves the static manual calculator; use the local web app for live GSI. Set **GitHub Actions** as the publishing source under Settings → Pages, then run the Pages workflow. See [GitHub's Pages setup guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+## 许可证 / License
+
+本项目基于 [MIT License](./LICENSE) 开源。 / Released under the [MIT License](./LICENSE).
